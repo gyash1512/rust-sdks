@@ -74,6 +74,7 @@ pub mod native {
     pub use crate::imp::{
         apm, audio_mixer, audio_resampler, frame_cryptor, packet_trailer, yuv_helper,
     };
+    pub use crate::imp::encoded_video_sink;
 }
 
 #[cfg(target_os = "android")]
